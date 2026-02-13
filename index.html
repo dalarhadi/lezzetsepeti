@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LezzetSepeti – Yemek Siparişi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER (ortak) -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-promo">
+                    <i class="fas fa-truck"></i> İlk siparişe özel ücretsiz kargo!
+                </div>
+                <div class="header-links">
+                    <a href="login.html">Giriş Yap</a>
+                    <a href="register.html">Kayıt Ol</a>
+                    <a href="#">Yardım</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-utensils"></i></span>
+                        <span class="logo-text">Lezzet<span>Sepeti</span></span>
+                    </a>
+                </div>
+                <div class="search-bar">
+                    <form class="search-form">
+                        <select>
+                            <option>Restoran ara</option>
+                            <option>Yemek ara</option>
+                            <option>Mutfağa göre</option>
+                        </select>
+                        <input type="text" placeholder="Restoran veya mutfak adı girin...">
+                        <button type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+                <div class="header-actions">
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>İstanbul, Kadıköy</span>
+                    </div>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <div class="user-menu">
+                        <button class="user-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Hesabım</span>
+                        </button>
+                        <div class="user-dropdown">
+                            <a href="orders.html">Siparişlerim</a>
+                            <a href="#">Favorilerim</a>
+                            <a href="#">Adreslerim</a>
+                            <a href="login.html">Çıkış Yap</a>
+                        </div>
+                    </div>
+                    <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>En sevdiğin lezzetler kapında!</h1>
+                <p>Binlerce restoran, onlarca mutfak çeşidi. Dakikalar içinde sipariş ver, sıcak sıcak gelsin.</p>
+                <form class="hero-search">
+                    <input type="text" placeholder="Adresini gir, restoranları keşfet...">
+                    <button type="submit">Keşfet</button>
+                </form>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=1080&q=80"
+                    alt="Yemek">
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORİLER -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popüler kategoriler</h2>
+                <a href="restaurants.html">Tümünü gör <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-pizza-slice"></i></div>
+                    <span>Pizza</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-hamburger"></i></div>
+                    <span>Burger</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-fish"></i></div>
+                    <span>Balık</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-dumpling"></i></div>
+                    <span>Çin</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-utensils"></i></div>
+                    <span>Ev Yemekleri</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-ice-cream"></i></div>
+                    <span>Tatlı</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-coffee"></i></div>
+                    <span>Kahvaltı</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-wine-bottle"></i></div>
+                    <span>İçecek</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPÜLER RESTORANLAR -->
+    <section class="popular-restaurants">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popüler restoranlar</h2>
+                <a href="restaurants.html">Tümünü gör <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="restaurant-grid">
+                <div class="restaurant-card">
+                    <a href="restaurant-detail.html">
+                        <div class="restaurant-image">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Restoran">
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>Burger Express</h3>
+                            <p class="restaurant-cuisine"><i class="fas fa-utensils"></i> Burger, Fast Food</p>
+                            <div class="restaurant-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">4.5 (1200+)</span>
+                            </div>
+                            <div class="restaurant-delivery">
+                                <span><i class="fas fa-clock"></i> 30-40 dk</span>
+                                <span><i class="fas fa-truck"></i> 20 TL</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="restaurant-card">
+                    <a href="restaurant-detail.html">
+                        <div class="restaurant-image">
+                            <img src="https://images.unsplash.com/photo-1552566624-52f8b3add5be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Restoran">
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>Pizza House</h3>
+                            <p class="restaurant-cuisine"><i class="fas fa-pizza-slice"></i> Pizza, İtalyan</p>
+                            <div class="restaurant-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">4.8 (2300+)</span>
+                            </div>
+                            <div class="restaurant-delivery">
+                                <span><i class="fas fa-clock"></i> 25-35 dk</span>
+                                <span><i class="fas fa-truck"></i> 15 TL</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="restaurant-card">
+                    <a href="restaurant-detail.html">
+                        <div class="restaurant-image">
+                            <img src="https://images.unsplash.com/photo-1579684947550-22e945225d9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Restoran">
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>Sushi Master</h3>
+                            <p class="restaurant-cuisine"><i class="fas fa-fish"></i> Sushi, Japon</p>
+                            <div class="restaurant-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">4.6 (890+)</span>
+                            </div>
+                            <div class="restaurant-delivery">
+                                <span><i class="fas fa-clock"></i> 35-50 dk</span>
+                                <span><i class="fas fa-truck"></i> 25 TL</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="restaurant-card">
+                    <a href="restaurant-detail.html">
+                        <div class="restaurant-image">
+                            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Restoran">
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>Kebapçı Hasan</h3>
+                            <p class="restaurant-cuisine"><i class="fas fa-utensils"></i> Kebap, Türk</p>
+                            <div class="restaurant-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">4.9 (3400+)</span>
+                            </div>
+                            <div class="restaurant-delivery">
+                                <span><i class="fas fa-clock"></i> 40-55 dk</span>
+                                <span><i class="fas fa-truck"></i> 10 TL</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NASIL ÇALIŞIR? -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header" style="text-align:center">
+                <h2>LezzetSepeti nasıl çalışır?</h2>
+                <p>Üç adımda yemeğin kapında</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>1. Konumunu gir</h3>
+                    <p>Sana en yakın restoranları bulalım.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>2. Yemeğini seç</h3>
+                    <p>Binlerce restoran ve yemek arasından seçim yap.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon"><i class="fas fa-truck"></i></div>
+                    <h3>3. Kapında</h3>
+                    <p>Siparişin hızlıca kapına gelsin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MOBİL UYGULAMA BANNER -->
+    <section class="app-banner">
+        <div class="container">
+            <div class="app-content">
+                <h2>Hemen mobil uygulamayı indir</h2>
+                <p>İlk siparişine özel 50 TL indirim kazan!</p>
+                <div class="app-buttons">
+                    <a href="#" class="app-btn">
+                        <i class="fab fa-apple"></i>
+                        <span>App Store'dan <strong>İndir</strong></span>
+                    </a>
+                    <a href="#" class="app-btn">
+                        <i class="fab fa-google-play"></i>
+                        <span>Google Play'den <strong>İndir</strong></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (ortak) -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <i class="fas fa-utensils"></i>
+                            <span>Lezzet<span>Sepeti</span></span>
+                        </div>
+                        <p>En sevdiğin lezzetler artık çok yakınında. Binlerce restoran, hızlı teslimat, güvenli ödeme.
+                        </p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Keşfet</h4>
+                        <ul>
+                            <li><a href="#">Restoranlar</a></li>
+                            <li><a href="#">Kampanyalar</a></li>
+                            <li><a href="#">Popüler mutfaklar</a></li>
+                            <li><a href="#">Yeni eklenenler</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>LezzetSepeti</h4>
+                        <ul>
+                            <li><a href="#">Hakkımızda</a></li>
+                            <li><a href="#">Kariyer</a></li>
+                            <li><a href="#">Basın odası</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>İletişim</h4>
+                        <address>
+                            <p><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</p>
+                            <p><i class="fas fa-phone"></i> 0850 123 45 67</p>
+                            <p><i class="fas fa-envelope"></i> destek@lezzetsepeti.com</p>
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 LezzetSepeti. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Ol – LezzetSepeti</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER (ortak) -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-promo">
+                    <i class="fas fa-truck"></i> İlk siparişe özel ücretsiz kargo!
+                </div>
+                <div class="header-links">
+                    <a href="login.html">Giriş Yap</a>
+                    <a href="register.html">Kayıt Ol</a>
+                    <a href="#">Yardım</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-utensils"></i></span>
+                        <span class="logo-text">Lezzet<span>Sepeti</span></span>
+                    </a>
+                </div>
+                <div class="search-bar">
+                    <form class="search-form">
+                        <select>
+                            <option>Restoran ara</option>
+                            <option>Yemek ara</option>
+                            <option>Mutfağa göre</option>
+                        </select>
+                        <input type="text" placeholder="Restoran veya mutfak adı girin...">
+                        <button type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+                <div class="header-actions">
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>İstanbul, Kadıköy</span>
+                    </div>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <div class="user-menu">
+                        <button class="user-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Hesabım</span>
+                        </button>
+                        <div class="user-dropdown">
+                            <a href="orders.html">Siparişlerim</a>
+                            <a href="#">Favorilerim</a>
+                            <a href="#">Adreslerim</a>
+                            <a href="login.html">Çıkış Yap</a>
+                        </div>
+                    </div>
+                    <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="auth-page">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1>Hesap Oluştur</h1>
+                <p>Hemen üye ol, ilk siparişine özel indirimi kaçırma!</p>
+            </div>
+            <form class="auth-form">
+                <div class="form-group">
+                    <label>Ad Soyad</label>
+                    <input type="text" placeholder="Ad Soyad">
+                </div>
+                <div class="form-group">
+                    <label>E-posta</label>
+                    <input type="email" placeholder="ornek@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Şifre</label>
+                    <input type="password" placeholder="En az 8 karakter">
+                </div>
+                <div class="form-group">
+                    <label>Telefon</label>
+                    <input type="tel" placeholder="05XX XXX XX XX">
+                </div>
+                <div class="form-checkbox">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">Kullanım koşullarını okudum, kabul ediyorum.</label>
+                </div>
+                <button type="submit" class="btn btn-primary">Kayıt Ol</button>
+            </form>
+            <div class="auth-footer">
+                Zaten hesabın var mı? <a href="login.html">Giriş Yap</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (ortak) -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <i class="fas fa-utensils"></i>
+                            <span>Lezzet<span>Sepeti</span></span>
+                        </div>
+                        <p>En sevdiğin lezzetler artık çok yakınında. Binlerce restoran, hızlı teslimat, güvenli ödeme.
+                        </p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Keşfet</h4>
+                        <ul>
+                            <li><a href="#">Restoranlar</a></li>
+                            <li><a href="#">Kampanyalar</a></li>
+                            <li><a href="#">Popüler mutfaklar</a></li>
+                            <li><a href="#">Yeni eklenenler</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>LezzetSepeti</h4>
+                        <ul>
+                            <li><a href="#">Hakkımızda</a></li>
+                            <li><a href="#">Kariyer</a></li>
+                            <li><a href="#">Basın odası</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>İletişim</h4>
+                        <address>
+                            <p><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</p>
+                            <p><i class="fas fa-phone"></i> 0850 123 45 67</p>
+                            <p><i class="fas fa-envelope"></i> destek@lezzetsepeti.com</p>
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 LezzetSepeti. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

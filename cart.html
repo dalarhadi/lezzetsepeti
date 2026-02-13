@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepetim – LezzetSepeti</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER (ortak) -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-promo">
+                    <i class="fas fa-truck"></i> İlk siparişe özel ücretsiz kargo!
+                </div>
+                <div class="header-links">
+                    <a href="login.html">Giriş Yap</a>
+                    <a href="register.html">Kayıt Ol</a>
+                    <a href="#">Yardım</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-utensils"></i></span>
+                        <span class="logo-text">Lezzet<span>Sepeti</span></span>
+                    </a>
+                </div>
+                <div class="search-bar">
+                    <form class="search-form">
+                        <select>
+                            <option>Restoran ara</option>
+                            <option>Yemek ara</option>
+                            <option>Mutfağa göre</option>
+                        </select>
+                        <input type="text" placeholder="Restoran veya mutfak adı girin...">
+                        <button type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+                <div class="header-actions">
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>İstanbul, Kadıköy</span>
+                    </div>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <div class="user-menu">
+                        <button class="user-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Hesabım</span>
+                        </button>
+                        <div class="user-dropdown">
+                            <a href="orders.html">Siparişlerim</a>
+                            <a href="#">Favorilerim</a>
+                            <a href="#">Adreslerim</a>
+                            <a href="login.html">Çıkış Yap</a>
+                        </div>
+                    </div>
+                    <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="cart-page">
+        <div class="container">
+            <h1>Sepetim</h1>
+            <div class="cart-layout">
+                <!-- Sepet ürünleri -->
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="Ürün">
+                        </div>
+                        <div class="cart-item-content">
+                            <div class="cart-item-header">
+                                <h3>Cheeseburger Menü</h3>
+                                <span class="cart-item-price">₺145</span>
+                            </div>
+                            <p class="cart-item-restaurant"><i class="fas fa-store"></i> Burger Express</p>
+                            <div class="cart-item-actions">
+                                <div class="quantity-selector small">
+                                    <button class="quantity-btn">-</button>
+                                    <input type="text" value="1" readonly>
+                                    <button class="quantity-btn">+</button>
+                                </div>
+                                <span class="cart-item-total">₺145</span>
+                                <button class="remove-item"><i class="fas fa-trash-alt"></i> Kaldır</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="https://images.unsplash.com/photo-1553979459-d39b2647c81c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="Ürün">
+                        </div>
+                        <div class="cart-item-content">
+                            <div class="cart-item-header">
+                                <h3>Double Burger</h3>
+                                <span class="cart-item-price">₺165</span>
+                            </div>
+                            <p class="cart-item-restaurant"><i class="fas fa-store"></i> Burger Express</p>
+                            <div class="cart-item-actions">
+                                <div class="quantity-selector small">
+                                    <button class="quantity-btn">-</button>
+                                    <input type="text" value="2" readonly>
+                                    <button class="quantity-btn">+</button>
+                                </div>
+                                <span class="cart-item-total">₺330</span>
+                                <button class="remove-item"><i class="fas fa-trash-alt"></i> Kaldır</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="Ürün">
+                        </div>
+                        <div class="cart-item-content">
+                            <div class="cart-item-header">
+                                <h3>Tavuk Burger</h3>
+                                <span class="cart-item-price">₺125</span>
+                            </div>
+                            <p class="cart-item-restaurant"><i class="fas fa-store"></i> Burger Express</p>
+                            <div class="cart-item-actions">
+                                <div class="quantity-selector small">
+                                    <button class="quantity-btn">-</button>
+                                    <input type="text" value="1" readonly>
+                                    <button class="quantity-btn">+</button>
+                                </div>
+                                <span class="cart-item-total">₺125</span>
+                                <button class="remove-item"><i class="fas fa-trash-alt"></i> Kaldır</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sipariş özeti -->
+                <div class="cart-summary">
+                    <h3>Sipariş Özeti</h3>
+                    <div class="summary-row">
+                        <span>Ara Toplam</span>
+                        <span>₺600</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Teslimat Ücreti</span>
+                        <span>₺20</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>İndirim</span>
+                        <span>-₺50</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Toplam</span>
+                        <strong>₺570</strong>
+                    </div>
+                    <div class="cart-actions">
+                        <button class="btn btn-primary btn-block">Devam Et</button>
+                        <a href="restaurants.html" class="btn btn-outline btn-block">Alışverişe Devam Et</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (ortak) -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <i class="fas fa-utensils"></i>
+                            <span>Lezzet<span>Sepeti</span></span>
+                        </div>
+                        <p>En sevdiğin lezzetler artık çok yakınında. Binlerce restoran, hızlı teslimat, güvenli ödeme.
+                        </p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Keşfet</h4>
+                        <ul>
+                            <li><a href="#">Restoranlar</a></li>
+                            <li><a href="#">Kampanyalar</a></li>
+                            <li><a href="#">Popüler mutfaklar</a></li>
+                            <li><a href="#">Yeni eklenenler</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>LezzetSepeti</h4>
+                        <ul>
+                            <li><a href="#">Hakkımızda</a></li>
+                            <li><a href="#">Kariyer</a></li>
+                            <li><a href="#">Basın odası</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>İletişim</h4>
+                        <address>
+                            <p><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</p>
+                            <p><i class="fas fa-phone"></i> 0850 123 45 67</p>
+                            <p><i class="fas fa-envelope"></i> destek@lezzetsepeti.com</p>
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 LezzetSepeti. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>
